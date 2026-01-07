@@ -1,0 +1,6 @@
+# VS Code settings
+.vscode/
+
+# csv_files
+csv_files/
+*.csv
